@@ -2,6 +2,12 @@
 
 <p align="center">Turn an Android phone into a trackpad, a media remote and a control panel for a Windows, Mac or Linux laptop, over a direct Bluetooth link with nothing in between.</p>
 
+> **Why this repository exists:** it carries Android 10 and 11 support for Edgepad, the work in
+> [akshit-bansal11/edgepad#182](https://github.com/akshit-bansal11/edgepad/pull/182). Upstream is
+> [akshit-bansal11/edgepad](https://github.com/akshit-bansal11/edgepad); this copy is kept public so anyone can
+> build or inspect the change whether or not the pull request is merged. The phone app here runs on Android 10
+> (API 29) and later.
+
 <p align="center">
 <a href="https://github.com/akshit-bansal11/edgepad/actions/workflows/ci.yml"><img src="https://github.com/akshit-bansal11/edgepad/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 <a href="https://github.com/akshit-bansal11/edgepad/releases/latest"><img src="https://img.shields.io/github/v/release/akshit-bansal11/edgepad" alt="Latest release"></a>
